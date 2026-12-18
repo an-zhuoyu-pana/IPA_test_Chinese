@@ -62,7 +62,8 @@ select{font-size:16px;padding:9px 10px;border-radius:9px;border:1px solid var(--
 .btn.p{background:var(--acc);border-color:var(--acc);color:#fff}
 .btn:disabled{opacity:.4;cursor:default}
 .cnt{font-size:13px;color:var(--mute);margin:4px 2px 6px}
-#list{overflow-y:auto;margin:0 -6px;padding:0 6px;display:grid;gap:4px;align-content:start}
+#list{overflow-y:auto;margin:0 -6px;padding:0 6px;flex:1 1 auto;min-height:0}
+#list .it{width:100%;margin-bottom:4px}
 @media(max-width:900px){#list{max-height:340px}}
 .it{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:3px 10px;align-items:center;text-align:left;border:1px solid transparent;border-bottom-color:var(--line);background:none;border-radius:9px;padding:10px 9px;min-height:44px}
 .it:hover{background:var(--bg)}
@@ -503,7 +504,7 @@ CREATE VIEW v AS SELECT ...;   GRANT SELECT ON 表 TO 用户;</pre>
    <li>科目A：IPA 官网的旧「午前」过去问与科目A 公开问题，重复率高，按本页各节集中刷，计算题（可用率、缓存、子网、损益分岐点、人月）一定要会算。</li>
    <li>科目B：伪代码题不要「看着猜」，在草稿纸上画变量追踪表；先读题干说明和函数规格，再看代码；空栏题把每个选项代入一个小例子验证。</li>
    <li>安全题：从题干给出的「状况」出发，选最直接对应的对策；不在题干范围内的「一般正确」选项往往是干扰项。</li>
-   <li>伪代码语法：数组下标<b>从 1 开始</b>（除非题目另有说明）；<span class="f">←</span> 是赋值；<span class="f">mod</span> 取余；<span class="f">and/or</span> 为短路求值。</li>
+   <li>伪代码语法：数组的要素番号从几开始由每题注明（真题几乎都写「要素番号は 1 から始まる」）；<span class="f">←</span> 是赋值；<span class="f">mod</span> 取余；<span class="f">÷</span> 按整数还是实数计算也看题目注记；运算优先级 <span class="f">not &gt; ×÷mod &gt; ＋− &gt; 比较 &gt; and &gt; or</span>。</li>
   </ul>
  </section>
 </div>
